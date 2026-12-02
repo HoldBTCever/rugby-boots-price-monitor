@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T00:29:35.596698+00:00",
+  "generated_at": "2026-12-02T22:00:40.897006+00:00",
   "window_days": 90,
-  "latest_date": "2026-12-01",
-  "latest_block": 978397,
+  "latest_date": "2026-12-02",
+  "latest_block": 978527,
   "models": [
     {
       "label": "Mizuno Waitangi SG",
       "versions": [
         {
           "version": "Club",
-          "avg_price_usd": 137.09,
-          "n_observations": 1371,
+          "avg_price_usd": 137.12,
+          "n_observations": 1374,
           "history": [
             {
               "block_height": 965258,
@@ -6116,11 +6116,22 @@
               "min_price_usd": 144.64,
               "min_site": "Rugbystuff",
               "min_url": "https://www.rugbystuff.com/products/mizuno-waitangi-club-rugby-boots-white-lava-orange"
+            },
+            {
+              "block_height": 978527,
+              "timestamp": "2026-12-02T18:56:04.637343-03:00",
+              "avg_price_usd": 153.76,
+              "max_price_usd": 166.79,
+              "max_site": "Rugbystuff",
+              "max_url": "https://www.rugbystuff.com/products/mizuno-waitangi-club-rugby-boots-black-silver",
+              "min_price_usd": 144.64,
+              "min_site": "Rugbystuff",
+              "min_url": "https://www.rugbystuff.com/products/mizuno-waitangi-club-rugby-boots-white-lava-orange"
             }
           ],
           "latest": {
-            "block_height": 978397,
-            "timestamp": "2026-12-01T21:25:26.644065-03:00",
+            "block_height": 978527,
+            "timestamp": "2026-12-02T18:56:04.637343-03:00",
             "avg_price_usd": 153.76,
             "max_price_usd": 166.79,
             "max_site": "Rugbystuff",
@@ -6132,8 +6143,8 @@
         },
         {
           "version": "Padrão",
-          "avg_price_usd": 122.25,
-          "n_observations": 3019,
+          "avg_price_usd": 122.24,
+          "n_observations": 3025,
           "history": [
             {
               "block_height": 965251,
@@ -12725,6 +12736,17 @@
               "min_url": "https://www.rugby-heaven.co.uk/products/mizuno-waitangi-ii-cl-adults-soft-ground-rugby-boots"
             },
             {
+              "block_height": 978527,
+              "timestamp": "2026-12-02T18:56:04.637343-03:00",
+              "avg_price_usd": 117.26,
+              "max_price_usd": 149.85,
+              "max_site": "Lovell Rugby",
+              "max_url": "https://www.lovellsports.com/products/mizuno-waitangi-rugby-boot",
+              "min_price_usd": 78.16,
+              "min_site": "Rugby Heaven",
+              "min_url": "https://www.rugby-heaven.co.uk/products/mizuno-waitangi-ii-cl-adults-soft-ground-rugby-boots"
+            },
+            {
               "block_height": null,
               "timestamp": "2026-09-03T10:57:23.431354-03:00",
               "avg_price_usd": 122.41,
@@ -12750,8 +12772,8 @@
         },
         {
           "version": "Pro",
-          "avg_price_usd": 218.37,
-          "n_observations": 2083,
+          "avg_price_usd": 218.36,
+          "n_observations": 2087,
           "history": [
             {
               "block_height": 965251,
@@ -19343,6 +19365,17 @@
               "min_url": "https://www.worldrugbyshop.com/products/mizuno-waitangi-pro-sg-wide-fit-white-metalic-gray"
             },
             {
+              "block_height": 978527,
+              "timestamp": "2026-12-02T18:56:04.637343-03:00",
+              "avg_price_usd": 213.49,
+              "max_price_usd": 224.99,
+              "max_site": "World Rugby Shop",
+              "max_url": "https://www.worldrugbyshop.com/products/mizuno-waitangi-pro-sg-wide-fit-white-metalic-gray",
+              "min_price_usd": 201.98,
+              "min_site": "Rugbystuff",
+              "min_url": "https://www.rugbystuff.com/products/mizuno-waitangi-pro-rugby-boots-black-silver"
+            },
+            {
               "block_height": null,
               "timestamp": "2026-09-03T10:57:23.431354-03:00",
               "avg_price_usd": 219.74,
@@ -19373,8 +19406,8 @@
       "versions": [
         {
           "version": "Padrão",
-          "avg_price_usd": 176.69,
-          "n_observations": 708,
+          "avg_price_usd": 176.65,
+          "n_observations": 710,
           "history": [
             {
               "block_height": 965251,
@@ -25966,6 +25999,17 @@
               "min_url": "https://www.rugby-heaven.co.uk/products/adidas-kakari-z1-adults-soft-ground-rugby-boots-purple-hq1243"
             },
             {
+              "block_height": 978527,
+              "timestamp": "2026-12-02T18:56:04.637343-03:00",
+              "avg_price_usd": 159.59,
+              "max_price_usd": 175.9,
+              "max_site": "Rugby Heaven",
+              "max_url": "https://www.rugby-heaven.co.uk/products/adidas-kakari-z-1-soft-ground-rugby-boots",
+              "min_price_usd": 143.27,
+              "min_site": "Rugby Heaven",
+              "min_url": "https://www.rugby-heaven.co.uk/products/adidas-kakari-z1-adults-soft-ground-rugby-boots-purple-hq1243"
+            },
+            {
               "block_height": null,
               "timestamp": "2026-09-03T10:57:23.431354-03:00",
               "avg_price_usd": 182.03,
@@ -25996,8 +26040,8 @@
       "versions": [
         {
           "version": "Elite",
-          "avg_price_usd": 127.44,
-          "n_observations": 5465,
+          "avg_price_usd": 127.42,
+          "n_observations": 5477,
           "history": [
             {
               "block_height": 965251,
@@ -32589,6 +32633,17 @@
               "min_url": "https://www.rugby-heaven.co.uk/products/adidas-kakari-elite-adults-soft-ground-rugby-boots-black-hq1244"
             },
             {
+              "block_height": 978527,
+              "timestamp": "2026-12-02T18:56:04.637343-03:00",
+              "avg_price_usd": 119.79,
+              "max_price_usd": 179.99,
+              "max_site": "World Rugby Shop",
+              "max_url": "https://www.worldrugbyshop.com/products/kakari-elite-sg-by-adidas-core-black-white-core-black",
+              "min_price_usd": 91.15,
+              "min_site": "Rugby Heaven",
+              "min_url": "https://www.rugby-heaven.co.uk/products/adidas-kakari-elite-adults-soft-ground-rugby-boots-black-hq1244"
+            },
+            {
               "block_height": null,
               "timestamp": "2026-09-03T10:57:23.431354-03:00",
               "avg_price_usd": 122.87,
@@ -32619,8 +32674,8 @@
       "versions": [
         {
           "version": "Padrão",
-          "avg_price_usd": 248.25,
-          "n_observations": 566,
+          "avg_price_usd": 248.26,
+          "n_observations": 568,
           "history": [
             {
               "block_height": 969049,
@@ -35734,16 +35789,27 @@
               "min_price_usd": 211.99,
               "min_site": "World Rugby Shop",
               "min_url": "https://www.worldrugbyshop.com/products/kakari-z-2-sg-by-adidas-black-white-carbon"
+            },
+            {
+              "block_height": 978527,
+              "timestamp": "2026-12-02T18:56:04.637343-03:00",
+              "avg_price_usd": 249.99,
+              "max_price_usd": 249.99,
+              "max_site": "World Rugby Shop",
+              "max_url": "https://www.worldrugbyshop.com/products/kakari-z-2-sg-by-adidas-black-white-carbon",
+              "min_price_usd": 249.99,
+              "min_site": "World Rugby Shop",
+              "min_url": "https://www.worldrugbyshop.com/products/kakari-z-2-sg-by-adidas-black-white-carbon"
             }
           ],
           "latest": {
-            "block_height": 978397,
-            "timestamp": "2026-12-01T21:25:26.644065-03:00",
-            "avg_price_usd": 211.99,
-            "max_price_usd": 211.99,
+            "block_height": 978527,
+            "timestamp": "2026-12-02T18:56:04.637343-03:00",
+            "avg_price_usd": 249.99,
+            "max_price_usd": 249.99,
             "max_site": "World Rugby Shop",
             "max_url": "https://www.worldrugbyshop.com/products/kakari-z-2-sg-by-adidas-black-white-carbon",
-            "min_price_usd": 211.99,
+            "min_price_usd": 249.99,
             "min_site": "World Rugby Shop",
             "min_url": "https://www.worldrugbyshop.com/products/kakari-z-2-sg-by-adidas-black-white-carbon"
           }
@@ -35755,8 +35821,8 @@
       "versions": [
         {
           "version": "Elite",
-          "avg_price_usd": 203.42,
-          "n_observations": 4636,
+          "avg_price_usd": 203.46,
+          "n_observations": 4645,
           "history": [
             {
               "block_height": 965251,
@@ -42348,6 +42414,17 @@
               "min_url": "https://www.tradeinn.com/rugby/en/canterbury-stampede-groundbreak-elite-sg-rugby-boots/141789167/p"
             },
             {
+              "block_height": 978527,
+              "timestamp": "2026-12-02T18:56:04.637343-03:00",
+              "avg_price_usd": 223.52,
+              "max_price_usd": 251.99,
+              "max_site": "World Rugby Shop",
+              "max_url": "https://www.worldrugbyshop.com/products/stampede-groundbreak-elite-sg-by-canterbury-white",
+              "min_price_usd": 143.31,
+              "min_site": "Rugby Heaven",
+              "min_url": "https://www.rugby-heaven.co.uk/products/canterbury-stampede-groundbreak-elite-adults-soft-ground-rugby-boots"
+            },
+            {
               "block_height": null,
               "timestamp": "2026-09-03T10:57:23.431354-03:00",
               "avg_price_usd": 194.9,
@@ -42374,7 +42451,7 @@
         {
           "version": "Pro",
           "avg_price_usd": 136.8,
-          "n_observations": 4448,
+          "n_observations": 4460,
           "history": [
             {
               "block_height": 965251,
@@ -48966,6 +49043,17 @@
               "min_url": "https://www.tradeinn.com/rugby/en/canterbury-stampede-groundbreak-pro-sg-rugby-boots/142877051/p"
             },
             {
+              "block_height": 978527,
+              "timestamp": "2026-12-02T18:56:04.637343-03:00",
+              "avg_price_usd": 135.77,
+              "max_price_usd": 162.99,
+              "max_site": "World Rugby Shop",
+              "max_url": "https://www.worldrugbyshop.com/products/stampede-groundbreak-pro-sg-by-canterbury-red-dahlia",
+              "min_price_usd": 101.99,
+              "min_site": "TradeInn",
+              "min_url": "https://www.tradeinn.com/rugby/en/canterbury-stampede-groundbreak-pro-sg-rugby-boots/142877051/p"
+            },
+            {
               "block_height": null,
               "timestamp": "2026-09-03T10:57:23.431354-03:00",
               "avg_price_usd": 133.16,
@@ -48991,8 +49079,8 @@
         },
         {
           "version": "Team",
-          "avg_price_usd": 107.22,
-          "n_observations": 6623,
+          "avg_price_usd": 107.23,
+          "n_observations": 6636,
           "history": [
             {
               "block_height": 965251,
@@ -55584,6 +55672,17 @@
               "min_url": "https://www.lovellsports.com/products/canterbury-stampede-groundbreak-team-soft-ground-rugby-boots"
             },
             {
+              "block_height": 978527,
+              "timestamp": "2026-12-02T18:56:04.637343-03:00",
+              "avg_price_usd": 109.41,
+              "max_price_usd": 131.99,
+              "max_site": "World Rugby Shop",
+              "max_url": "https://www.worldrugbyshop.com/products/stampede-groundbreak-team-sg-by-canterbury-white",
+              "min_price_usd": 67.76,
+              "min_site": "Lovell Rugby",
+              "min_url": "https://www.lovellsports.com/products/canterbury-stampede-groundbreak-team-soft-ground-rugby-boots"
+            },
+            {
               "block_height": null,
               "timestamp": "2026-09-03T10:57:23.431354-03:00",
               "avg_price_usd": 104.9,
@@ -55618,8 +55717,8 @@
       "versions": [
         {
           "version": "Elite",
-          "avg_price_usd": 131.17,
-          "n_observations": 2543,
+          "avg_price_usd": 131.15,
+          "n_observations": 2546,
           "history": [
             {
               "block_height": 965251,
@@ -62211,6 +62310,17 @@
               "min_url": "https://www.rugbystuff.com/products/oxen-raptor-elite-8-stud-rugby-boots-white-black"
             },
             {
+              "block_height": 978527,
+              "timestamp": "2026-12-02T18:56:04.637343-03:00",
+              "avg_price_usd": 111.19,
+              "max_price_usd": 130.28,
+              "max_site": "Rugby Heaven",
+              "max_url": "https://www.rugby-heaven.co.uk/products/oxen-raptor-elite-k-leather-adults-multi-ground-rugby-boots",
+              "min_price_usd": 101.64,
+              "min_site": "Rugbystuff",
+              "min_url": "https://www.rugbystuff.com/products/oxen-raptor-elite-8-stud-rugby-boots-white-black"
+            },
+            {
               "block_height": null,
               "timestamp": "2026-09-03T10:57:23.431354-03:00",
               "avg_price_usd": 131.61,
@@ -68419,8 +68529,8 @@
       "versions": [
         {
           "version": "Elite",
-          "avg_price_usd": 66.89,
-          "n_observations": 600,
+          "avg_price_usd": 66.88,
+          "n_observations": 601,
           "history": [
             {
               "block_height": 965251,
@@ -75012,6 +75122,17 @@
               "min_url": "https://www.rugby-heaven.co.uk/products/oxen-viper-elite-adults-multi-ground-rugby-boots"
             },
             {
+              "block_height": 978527,
+              "timestamp": "2026-12-02T18:56:04.637343-03:00",
+              "avg_price_usd": 65.13,
+              "max_price_usd": 65.13,
+              "max_site": "Rugby Heaven",
+              "max_url": "https://www.rugby-heaven.co.uk/products/oxen-viper-elite-adults-multi-ground-rugby-boots",
+              "min_price_usd": 65.13,
+              "min_site": "Rugby Heaven",
+              "min_url": "https://www.rugby-heaven.co.uk/products/oxen-viper-elite-adults-multi-ground-rugby-boots"
+            },
+            {
               "block_height": null,
               "timestamp": "2026-09-03T10:57:23.431354-03:00",
               "avg_price_usd": 67.4,
@@ -75042,8 +75163,8 @@
       "versions": [
         {
           "version": "Padrão",
-          "avg_price_usd": 147.44,
-          "n_observations": 6000,
+          "avg_price_usd": 147.39,
+          "n_observations": 6010,
           "history": [
             {
               "block_height": 965251,
@@ -81626,6 +81747,17 @@
             {
               "block_height": 978397,
               "timestamp": "2026-12-01T21:25:26.644065-03:00",
+              "avg_price_usd": 114.27,
+              "max_price_usd": 130.29,
+              "max_site": "Rugby Heaven",
+              "max_url": "https://www.rugby-heaven.co.uk/products/oxen-meta-x-8-stud-rugby-boots-black-ox26ms8sbo",
+              "min_price_usd": 84.63,
+              "min_site": "Rugby Heaven",
+              "min_url": "https://www.rugby-heaven.co.uk/products/oxen-meta-x-soft-ground-rugby-boots-yellow-ox26ms6syf"
+            },
+            {
+              "block_height": 978527,
+              "timestamp": "2026-12-02T18:56:04.637343-03:00",
               "avg_price_usd": 114.27,
               "max_price_usd": 130.29,
               "max_site": "Rugby Heaven",
